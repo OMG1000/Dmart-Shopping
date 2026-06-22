@@ -1,0 +1,13 @@
+//		   Part filePart = request.getPart("Image");
+//		   String fileName = System.currentTimeMillis() + "_" + filePart.getSubmittedFileName(); // Unique file name
+//		   
+//	        String uploadDir = getServletContext().getRealPath("/Gallery"); // Directory: Gallery
+//	        File uploadPath = new File(uploadDir);
+//	        if (!uploadPath.exists()) {
+//	            uploadPath.mkdir(); // Create directory if not exists
+//	        }
+//	        
+//	        // Save file to directory
+//	        filePart.write(uploadDir + File.separator + fileName);
+//	        
+//	        System.out.print(uploadDir + File.separator + fileName);
